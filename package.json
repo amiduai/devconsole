@@ -1,0 +1,13 @@
+{
+  "name": "devconsole",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MVP Dev Console — 一个人做产品时的开发驾驶舱。零依赖。",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dev Console</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🛠</text></svg>">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="dot"></span>
+    <span id="projName" class="proj" contenteditable="plaintext-only" spellcheck="false"></span>
+    <span id="projVer" class="ver" contenteditable="plaintext-only" spellcheck="false"></span>
+  </div>
+  <div class="top-right">
+    <span id="verifyPill" class="pill hidden"></span>
+    <input id="search" type="search" placeholder="搜索  /" autocomplete="off">
+  </div>
+</header>
+
+<main>
+  <section class="capture" id="captureCard">
+    <textarea id="capture" rows="2" placeholder="发生什么问题了？随便说一句 —— 或直接 ⌘V 贴截图"></textarea>
+    <div id="captureShots" class="shot-strip"></div>
+    <div class="capture-bar">
+      <span class="hint" id="captureHint">⌘↵ 记录 · 交给 AI 整理成工单</span>
+      <button id="btnCapture" class="btn primary">记录</button>
+    </div>
+  </section>
+
+  <div id="lists"></div>
+</main>
+
+<div id="scrim" class="scrim hidden"></div>
+<aside id="drawer" class="drawer hidden" aria-label="工单详情"></aside>
+<div id="toast" class="toast hidden"></div>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
